@@ -8,7 +8,7 @@ platforms: [linux, macos]
 prerequisites:
   commands: [sbatch, squeue, sacct, scontrol, scancel, sstat, tail, awk, sed, find, ls, dirname]
 metadata:
-  hermes:
+  agent:
     tags: [MLOps, HPC, Slurm, SSH, Job Scheduling, Monitoring, Failure Recovery, Checkpointing]
     requires_toolsets: [terminal]
 ---
