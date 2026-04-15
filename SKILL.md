@@ -1,6 +1,6 @@
 ---
 name: slurm-job-automation
-description: Automates Slurm job submission, monitoring, log discovery, evidence-based failure diagnosis, reruns with adjusted parameters, checkpoint resume, and concise status reporting through Hermes terminal access.
+description: Automates Slurm job submission, monitoring, log discovery, evidence-based failure diagnosis, reruns with adjusted parameters, checkpoint resume, and concise status reporting through the agent's terminal access.
 version: 1.0.0
 author: Louis Forster
 license: MIT
@@ -15,7 +15,7 @@ metadata:
 
 # Slurm Job Automation
 
-Use this skill when Hermes already has terminal access to a Slurm-capable shell, usually on a cluster login node reached through SSH.
+Use this skill when the agent already has terminal access to a Slurm-capable shell, usually on a cluster login node reached through SSH.
 
 This skill is for Slurm workflow automation only. It should submit jobs, inspect scheduler state, discover the real log paths, diagnose failures from evidence, rerun with corrected parameters, resume from checkpoints, cancel or requeue when appropriate, and send concise status updates.
 
@@ -32,7 +32,7 @@ Use this skill when the user wants to:
 - rerun with adjusted resources or command arguments
 - resume a training or evaluation run from checkpoint
 - cancel or requeue a job
-- get concise Hermes updates instead of raw scheduler output
+- get concise agent updates instead of raw scheduler output
 
 Do not use this skill for:
 
@@ -432,7 +432,7 @@ Use these templates for user-facing replies. Keep them short, evidence-based, an
 
 ### Slurm Environment Not Detected
 
-Use this when the current Hermes terminal is not actually attached to a Slurm-capable SSH/login-node shell.
+Use this when the current agent terminal is not actually attached to a Slurm-capable SSH/login-node shell.
 
 ```text
 Slurm environment not detected
@@ -442,8 +442,8 @@ User: <user>
 Working directory: <pwd>
 Slurm commands found: <list_or_none>
 
-Conclusion: this Hermes terminal is not currently attached to a Slurm login node.
-Next action: run Hermes from the SSH-connected cluster shell, or attach Hermes to that shell and rerun the readiness check.
+Conclusion: this agent terminal is not currently attached to a Slurm login node.
+Next action: run the agent from the SSH-connected cluster shell, or attach the agent to that shell and rerun the readiness check.
 ```
 
 ### Submission Success
